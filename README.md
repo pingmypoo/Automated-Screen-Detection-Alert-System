@@ -149,16 +149,6 @@ cd Automated-Screen-Detection-Alert-System
 
 ---
 
-## 🔒 Security Best Practices | ข้อแนะนำด้านความปลอดภัย
-
-- **ห้ามเปิดเผย Discord Webhook URL จริงบน Public Repository:** ควรเว้นค่า `WebhookURL=` ในไฟล์ `config.ini` และ `settings.ini` ให้เป็นค่าว่างก่อน `git push` หรือเพิ่มไฟล์ตั้งค่าส่วนตัวลงใน `.gitignore` เพื่อป้องกันบุคคลภายนอกยิงข้อความสแปมเข้า Discord ของคุณ:
-  ```ini
-  [Settings]
-  WebhookURL=YOUR_DISCORD_WEBHOOK_URL_HERE
-  UserId=YOUR_DISCORD_USER_ID
-  ```
-
----
 
 ## 👨‍💻 Author | ผู้พัฒนา
 
